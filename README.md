@@ -1,0 +1,5 @@
+# Coco-Inspired Homemade Perfume
+
+A short, beginner-friendly DIY perfume recipe inspired by the public notes of Coco Mademoiselle — Sicilian orange and bergamot on top; May rose, jasmine and lychee in the heart; patchouli, vetiver, vanilla and white musk at the base. An original inspired-by blend with concrete drop/ml amounts, simple mixing steps, 14-day maceration and skin-safety notes. Running `main.py` writes the recipe to `/output/entry.txt` (or `$OUTPUT_DIR/entry.txt`).
+
+[![make.fun](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)](https://make.fun/competitions/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186) [![rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/Kopler12/kopler-coco-copycat/rank.svg)](https://make.fun/competitions/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186) [![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/Kopler12/kopler-coco-copycat/reward.svg)](https://make.fun/competitions/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
